@@ -1,0 +1,10 @@
+test cases -
+login page
+
+page wise jayege - login page
+base pages likhe ab unko actual jgh call kiye
+ab page wise classes bnte jayege uske pehle validation pr focus krte hai
+
+task - page wise automation-
+1) page class - locators,actions likho
+2) test class - call ant test those page
